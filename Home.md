@@ -1,6 +1,6 @@
-# Welcome to the PoopCoop wiki!
+# PoopCoop Wiki
 
-This wiki is primarily written to hold fabrication & assembly instructions for the PoopCoop enclosure, designed by Dr. Brian Trevelline, and is a modular system for collecting fecal samples from small passerine birds.
+Welcome to the PoopCoop wiki! This wiki is primarily written to hold fabrication & assembly instructions for the PoopCoop enclosure, designed by Dr. Brian Trevelline, and is a modular system for collecting fecal samples from small passerine birds.
 
 ## Overview
 The **PoopCoop** is a *reusable*, *transportable*, & *sterilizable* multi-chambered enclosure designed to *simplify* the collection of **fecal samples** from **small passerines**, intended for use by researchers working in *captive facilities* or *field settings* where organized, individual-level fecal sample collection is necessary.
