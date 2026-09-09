@@ -37,22 +37,22 @@ Each laser cut acrylic piece is **4 mm thick** & therefore, only _length″ × h
 
 1. Begin by aligning the **acrylic bottom piece** with the **acrylic back piece** & _two_ **acrylic side pieces**, ensuring that the _box joints are clipped together_.
 
-**_Note:_**
+> **_Note:_**
 
-- Tape could be used to ensure that the siding & bottom pieces remained conjoined.
-- The bottom piece does not feature screw hole cutouts.
+> - Tape could be used to ensure that the siding & bottom pieces remained conjoined.
+> - The bottom piece does not feature screw hole cutouts.
 
 2. Align the with the **acrylic bottom** & **back piece** with the _two_ **acrylic side pieces**, ensuring that the _box joints are clipped together_.
 
-**_Note:_**
+> **_Note:_**
 
-- Tape could be used to ensure that the siding and bottom pieces remained conjoined.
+> - Tape could be used to ensure that the siding and bottom pieces remained conjoined.
 
 3. Align the **acrylic top piece** with the _two_ **side** & the **back pieces**, ensuring that the _box joints are clipped together_.
 
-**_Note:_**
+> **_Note:_**
 
-- The top piece features four screw hole cutouts that should be facing the door slots.
+> - The top piece features four screw hole cutouts that should be facing the door slots.
 
 4. Insert the **acrylic vertical diving piece** in the _middle of the enclosure_, ensuring that the _bottom_ & _top tongue inserts_ align with the _top_ & _bottom pieces groove slot_. 
 
@@ -60,12 +60,12 @@ Each laser cut acrylic piece is **4 mm thick** & therefore, only _length″ × h
 
 6. Once the entire enclosure & shelves are assembled, apply a _small line_ of **16 IPS Weld-On Acrylic Plastic Cement** at each location the _acrylic pieces meet_, ensuring that the cement fully seals the chambers. 
 
-**IMPORTANT:_**
+> **IMPORTANT:_**
 
-This will take _three rounds_ of applying the cement & then leaving to dry for roughly 45 minutes in-between each round.
+> This will take _three rounds_ of applying the cement & then leaving to dry for roughly 45 minutes in-between each round.
 
-- It is recommended to flip the enclosure after each crease is filled in a given X/Y/Z direction.
-- **Be aware!** The cement has a very pungent aroma & it may be best to apply it within a fume hood.
+> - It is recommended to flip the enclosure after each crease is filled in a given X/Y/Z direction.
+> - **Be aware!** The cement has a very pungent aroma & it may be best to apply it within a fume hood.
 
 7. Install a **double roller catch** into each module aligned with the _two screw holes_ found at the _top of each module_ by:
 
@@ -73,9 +73,9 @@ This will take _three rounds_ of applying the cement & then leaving to dry for r
 - Pushing an **M3 × 8 mm button head screw** through the _top of the hole_ & into the double roller catch
 - Aligning an **M3 × 0.5 mm hex nut** with the _bottom_ of the **M3 × 8 mm button head screw**, then driving the button head screw to install the **catch**
 
-**_Note:_**
+> **_Note:_**
 
-- To make driving the screw more accessible, use a pair of needle-nose pliers to hold the nut in place with one hand as the other is used to drive the screw.
+> - To make driving the screw more accessible, use a pair of needle-nose pliers to hold the nut in place with one hand as the other is used to drive the screw.
 
 # Door Assembly
 
@@ -112,16 +112,16 @@ Each piece takes anywhere between _2_ to _2 ½ hours_ to print.
 
 8. Once each piece is printed, be aware that each of the **left** / **right doors** require _clean up_ after they’re printed as each door is printed with _supports_ that must be removed.
 
-**_Note:_**
+> **_Note:_**
 
-- The supports that must be removed include _screw hole ports_, along with _general supports_ along the _door slider insert_ & the _double action door hinge port_.
-- A router equipped with a sandpaper bit was used to further smooth out the areas with supports removed.
+> - The supports that must be removed include _screw hole ports_, along with _general supports_ along the _door slider insert_ & the _double action door hinge port_.
+> - A router equipped with a sandpaper bit was used to further smooth out the areas with supports removed.
 
 9. Align & _sandwich_ one of the **left** / **right door frames** with a **door port** followed by a **back door plate**, then drive _8_ **M3 × 8 mm button head screws** into each of the _screw holes_ around the _port hole_, along with _4_ **M3 × 8 mm button head screws** into the _outside screw ports_.
 
-**_Note:_**
+> **_Note:_**
 
-- The _smooth side of the door port_ should be facing the _back of the door_ assembly for more accessible sterilization.
+> - The _smooth side of the door port_ should be facing the _back of the door_ assembly for more accessible sterilization.
 
 10. Install the **strike clip** into the appropriate _left_ or _right corner_ of the **door assembly** by aligning the **strike clip** with the _screw ports_ & then driving _2_ **M3 × 8 mm button head screws** into the ports.
 
